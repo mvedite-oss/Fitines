@@ -1,0 +1,5 @@
+COMO ABRIR (precisa de servidor local por causa da câmera e das notificações):
+1. Descompacta a pasta
+2. Abre o terminal dentro da pasta e roda:  python -m http.server 8000
+3. Abre no navegador:  http://localhost:8000
+Ou sobe a pasta de graça no Netlify / GitHub Pages (https) e abre no celular.
